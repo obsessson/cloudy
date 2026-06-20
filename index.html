@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Підключення стилів -->
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Iosevka+Charon:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+
+
+    <title>Cloudy</title>
+  </head>
+  <body>
+    <div class="main-content">
+    <div class="container">
+
+        <header>
+            <h1>☁️Cloudy</h1>
+
+            <div class="search-box">
+                <input type="text" id="cityInput" placeholder="Обрати місто..">
+                <button id="searchBtn">Знайти</button>
+            </div>
+        </header>
+
+        <main class="weather-card">
+
+            <h2 id="city">Київ</h2>
+
+            <p id="date"></p>
+
+            <div class="temperature">
+                22°C
+            </div>
+
+            <div class="weather-icon">
+                ☀️
+            </div>
+
+            <p class="condition">
+                Сонячно
+            </p>
+
+            <div class="details">
+
+                <div class="detail">
+                    <h3>Вологість</h3>
+                    <p>65%</p>
+                </div>
+
+                <div class="detail">
+                    <h3>Вітер</h3>
+                    <p>12 м/с</p>
+                </div>
+
+                <div class="detail">
+                    <h3>Тиск</h3>
+                    <p>1015 мм</p>
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+    <div class="forecast-panel">
+
+    <h2 class="forecast-title">Погода по годинах</h2>
+
+    <div class="hourly" id="hourlyForecast">
+        <!-- JS додає години -->
+    </div>
+
+    <h2 class="forecast-title week-title">7 днів</h2>
+
+    <div class="week" id="weeklyForecast">
+        <!-- JS додає дні -->
+    </div>
+
+</div>
+</div> <!-- main-content -->
+<footer class="map-footer">
+ <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d37771415.233998306!2d19.395409142623116!3d52.562548455517344!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1suk!2sua!4v1781967797514!5m2!1suk!2sua" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+ allowfullscreen=""
+ loading="lazy">
+ ></iframe>
+</footer>
+    <script
+      src="https://use.fontawesome.com/releases/v5.15.4/js/all.js"
+      integrity="sha384-rOA1PnstxnOBLzCLMcre8ybwbTmemjzdNlILg8O7z1lUkLXozs4DHonlDtnE7fpc"
+      crossorigin="anonymous"
+    ></script>
+    <script src="script.js"></script>
+  </body>
+</html>
